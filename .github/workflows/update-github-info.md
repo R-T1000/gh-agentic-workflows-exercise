@@ -21,6 +21,8 @@ tools:
   web-fetch: {}
 safe-outputs:
   create-pull-request:
+    reviewers:
+      - monatheoctocat
     allowed-files:
       - site/content/github-info.md
 ---
@@ -39,7 +41,6 @@ Edit only `site/content/github-info.md`. If neither source has a meaningful new
 addition, use `noop` with a brief reason. If a required source cannot be fetched
 or verified, use `report_incomplete` and do not propose an update.
 
-When the page needs an update, use `create-pull-request` to open one for Mona's
-review before anything is published. Include a concise summary and the source
-links in the PR description, and explicitly ask Mona to review it. Never write
-directly to `main` or merge the PR.
+When the page needs an update, use `create-pull-request` to open a pull request for Mona to review.
+Include a concise summary and the source links in the PR description, and explicitly ask Mona
+to review it. Never write directly to `main` or merge the PR.
