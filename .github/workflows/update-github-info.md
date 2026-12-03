@@ -16,6 +16,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch: {}
@@ -30,14 +31,15 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and the current `site/content/github-info.md`. Fetch both
-https://github.blog/latest/ and https://github.blog/changelog/.
+https://github.blog/latest/ and https://github.blog/changelog/. Also web fetch
+https://awesome-copilot.github.com/workflows/.
 
-Find recent, developer-relevant information that is both useful to the page and not
+Find recent, developer-relevant information that is useful to the page and not
 already covered. Verify details against the official source pages. Keep summaries
 short and practical, preserve the existing editorial angle, and link each addition
-to its specific GitHub Blog or Changelog source.
+to its specific source.
 
-Edit only `site/content/github-info.md`. If neither source has a meaningful new
+Edit only `site/content/github-info.md`. If none of the sources has a meaningful new
 addition, use `noop` with a brief reason. If a required source cannot be fetched
 or verified, use `report_incomplete` and do not propose an update.
 
